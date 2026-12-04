@@ -21,10 +21,10 @@
 ### Security Focus &amp; Core Stack
 
 <p align="center">
+  <img src="https://img.shields.io/badge/AI_Agent_Automation-4C1D95?style=for-the-badge&logo=probot&logoColor=E9D5FF" alt="AI Agent Automation" />
   <img src="https://img.shields.io/badge/Passive_ASM_%26_Recon-4C1D95?style=for-the-badge&logo=hackthebox&logoColor=7DD3FC" alt="Passive ASM & Recon" />
   <img src="https://img.shields.io/badge/Network_%26_TLS_Security-4C1D95?style=for-the-badge&logo=wireshark&logoColor=7DD3FC" alt="Network & TLS Security" />
   <img src="https://img.shields.io/badge/AppSec_%26_Web_Audit-4C1D95?style=for-the-badge&logo=owasp&logoColor=4ADE80" alt="AppSec & Web Audit" />
-  <img src="https://img.shields.io/badge/AI_Agent_Automation-4C1D95?style=for-the-badge&logo=probot&logoColor=E9D5FF" alt="AI Agent Automation" />
 </p>
 
 <p align="center">
