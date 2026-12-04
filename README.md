@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  Cybersecurity student &amp; independent builder focused on <strong>security automation</strong>, <strong>passive reconnaissance</strong>, and <strong>AI-agent developer tooling</strong>.<br/>
-  Core SaaS products live in private repositories — selected developer tools and Orca plugins are released in the open.
+  Cybersecurity student &amp; independent builder focused on <strong>security automation</strong>, <strong>passive reconnaissance</strong>, and <strong>AI-agent workflows</strong>.<br/>
+  Core security SaaS products live in private repositories — selected developer tools and Orca plugins are released in the open.
 </p>
 
 ---
@@ -13,23 +13,26 @@
 
 | Project | Status | Description | Stack |
 | --- | --- | --- | --- |
-| **[Antigravity &amp; Agent Quotas](https://github.com/DastyX-T/antigravity-quotas)**<br/><sub>[Orca Plugins Catalog →](https://orca.dev/plugins/dastyx-t/antigravity-quotas)</sub> | `Open Source` | Safe, on-demand Antigravity 5-hour &amp; weekly quota tracker for Orca (`0` background calls via official `agy /usage`), customizable widgets &amp; cross-agent session analytics | `TypeScript` `React` `Node.js` |
 | **Passive ASM SaaS**<br/><sub>Web Platform &amp; Automated PDF Reports</sub> | `Private · Building` | Strictly passive external attack surface assessment — DNS, TLS, email hygiene &amp; web perimeter checks with executive-grade PDF reports and web dashboard | `Python` `FastAPI` `React` `Playwright` |
+| **[Antigravity &amp; Agent Quotas](https://github.com/DastyX-T/antigravity-quotas)**<br/><sub>[Orca Plugins Catalog →](https://orca.dev/plugins/dastyx-t/antigravity-quotas)</sub> | `Open Source` | Safe, on-demand Antigravity 5-hour &amp; weekly quota tracker for Orca (`0` background calls via official `agy /usage`), customizable widgets &amp; cross-agent session analytics | `TypeScript` `React` `Node.js` |
 
 ---
 
-### Stack & Focus
+### Security Focus &amp; Core Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Passive_ASM_%26_Recon-4C1D95?style=for-the-badge&logo=hackthebox&logoColor=7DD3FC" alt="Passive ASM & Recon" />
+  <img src="https://img.shields.io/badge/Network_%26_TLS_Security-4C1D95?style=for-the-badge&logo=wireshark&logoColor=7DD3FC" alt="Network & TLS Security" />
+  <img src="https://img.shields.io/badge/AppSec_%26_Web_Audit-4C1D95?style=for-the-badge&logo=owasp&logoColor=4ADE80" alt="AppSec & Web Audit" />
+  <img src="https://img.shields.io/badge/AI_Agent_Automation-4C1D95?style=for-the-badge&logo=probot&logoColor=E9D5FF" alt="AI Agent Automation" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3B1F5E?style=for-the-badge&logo=python&logoColor=7DD3FC" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3B1F5E?style=for-the-badge&logo=typescript&logoColor=7DD3FC" alt="TypeScript" />
   <img src="https://img.shields.io/badge/FastAPI-3B1F5E?style=for-the-badge&logo=fastapi&logoColor=4ADE80" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-3B1F5E?style=for-the-badge&logo=react&logoColor=7DD3FC" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-3B1F5E?style=for-the-badge&logo=nodedotjs&logoColor=4ADE80" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3B1F5E?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Linux_%2F_WSL2-3B1F5E?style=for-the-badge&logo=linux&logoColor=E9D5FF" alt="Linux / WSL2" />
   <img src="https://img.shields.io/badge/Docker-3B1F5E?style=for-the-badge&logo=docker&logoColor=7DD3FC" alt="Docker" />
-  <img src="https://img.shields.io/badge/SQLite-3B1F5E?style=for-the-badge&logo=sqlite&logoColor=7DD3FC" alt="SQLite" />
 </p>
 
 ---
@@ -41,5 +44,5 @@
 </p>
 
 <p align="center">
-  <sub>Open to security engineering collaborations, developer tooling, and SaaS inquiries.</sub>
+  <sub>Open to cybersecurity engineering roles, security automation, and SaaS collaborations.</sub>
 </p>
